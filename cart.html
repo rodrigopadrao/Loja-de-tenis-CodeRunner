@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Carrinho de compras • CodeRunner">
+  <link rel="icon" href="img/favicon.ico">
+  <link rel="stylesheet" href="style.css">
+  <title>CodeRunner — Carrinho</title>
+</head>
+<body>
+  <header class="container" role="banner">
+    <div class="branding">
+      <h1>Code<span>Runner</span></h1>
+      <p class="tagline">Código no pé, velocidade na mente.</p>
+      <p class="actions">
+        <a class="btn btn-primary" href="index.html">Página Inicial</a>
+        <a class="btn btn-outline" href="catalogo.html">Catálogo</a>
+      </p>
+    </div>
+    <nav class="wrapper" aria-label="Navegação principal">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="precos.html">Tabela de preços</a></li>
+        <li><a href="cadastro.html">Cadastro</a></li>
+        <li><a href="corridas.html">Corridas</a></li>
+        <li><a href="cart.html" aria-current="page">Carrinho (<span data-cart-badge>0 • R$ 0,00</span>)</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="cart-wrap" id="conteudo-principal">
+    <h2>Seu carrinho</h2>
+
+    <div id="cart-empty" class="empty" hidden>
+      <p>Seu carrinho está vazio.</p>
+      <p><a class="btn btn-primary" href="catalogo.html">Ver catálogo</a></p>
+    </div>
+
+    <table id="cart-table">
+      <thead>
+        <tr>
+          <th>Produto</th>
+          <th>Preço</th>
+          <th>Qtd.</th>
+          <th>Subtotal</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <section id="cart-actions" hidden>
+      <div class="totals">
+        <strong>Total:</strong>
+        <span id="cart-total">R$ 0,00</span>
+        <button id="btn-clear" class="btn">Limpar carrinho</button>
+        <button id="btn-buy" class="btn btn-primary">Finalizar compra</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrapper">
+    <p>
+      <small>&copy; <time datetime="2025">2025</time> Rodrigo Padrão · Versão 1.0.8 · Esta página é parte de um
+                exercício do curso CAIXAVERSO - 02 | Dev Front-end - I | #1453 </small>
+    </p>
+  </footer>
+
+  <script src="app.js" type="module" defer></script>
+</body>
+</html>

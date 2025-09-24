@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+        content="Conheça a CodeRunner: tecnologia e paixão por corrida. Preço justo, qualidade garantida em cada passada!">
+    <link rel="icon" href="img/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="img/coderunner_icon_32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="img/coderunner_icon_96.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="img/coderunner_icon_180.png">
+    <link rel="manifest" href="site.webmanifest">
+    <meta name="theme-color" content="#0c2230">
+    <link rel="canonical" href="https://seudominio.com.br/precos.html">
+    <title>CodeRunner — Preços</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo</a>
+
+    <header class="container" role="banner">
+        <div class="branding">
+            <h1>Code<span>Runner</span></h1>
+            <p class="tagline">Código no pé, velocidade na mente.</p>
+            <p class="actions">
+                <a class="btn btn-primary" href="index.html">Página Inicial</a>
+                <a class="btn btn-outline" href="#contato">Fale conosco</a>
+            </p>
+        </div>
+
+        <nav class="wrapper" aria-label="Navegação principal">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="precos.html" aria-current="page">Tabela de preços</a></li>
+                <li><a href="cadastro.html">Cadastro</a></li>
+                <li><a href="corridas.html">Corridas</a></li>
+                <li><a href="cart.html">Carrinho (<span data-cart-badge>0 • R$ 0,00</span>)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="conteudo-principal">
+
+        
+        <section aria-labelledby="destaque" class="wrapper">
+            <h2 id="destaque" class="visually-hidden">Destaques</h2>
+            <style>
+              .product-grid { display: grid; grid-template-columns: repeat(3, minmax(180px, 1fr)); gap: 1rem; align-items: start; }
+              .product-card { background: var(--card, #0e2636); border: 1px solid var(--line, #173447); border-radius: 14px; padding: .75rem; box-shadow: var(--shadow, 0 6px 18px rgba(0,0,0,.25)); }
+              .product-media { position: relative; display: block; overflow: hidden; border-radius: 10px; }
+              .product-media img { width: 100%; height: auto; display: block; border-radius: 10px; border: 1px solid var(--line, #173447); }
+              .add-overlay { position: absolute; left: .5rem; right: .5rem; bottom: .5rem; padding: .6rem .9rem; border-radius: .75rem; font-weight: 800; border: 0; background: var(--brand, #1ec1ff); color: #0b1d2a; cursor: pointer; }
+              @media (hover:hover) {
+                .add-overlay { transform: translateY(6px); opacity: 0; transition: .18s ease-in-out; }
+                .product-media:hover .add-overlay, .add-overlay:focus { transform: translateY(0); opacity: 1; }
+              }
+              .product-title { margin: .6rem 0 0; font-weight: 800; }
+              .product-price { margin: .2rem 0 0; color: var(--muted, #9db1bf); font-variant-numeric: tabular-nums; }
+              @media (max-width: 760px) {
+                .product-grid { grid-template-columns: 1fr; }
+                .add-overlay { position: static; margin-top: .6rem; }
+              }
+            </style>
+            <div class="product-grid">
+              <figure class="product-card">
+                <div class="product-media">
+                  <img src="img/runfalcon.jpg" width="600" height="300" loading="lazy" alt="Adidas Runfalcon 5">
+                  <button class="add-overlay"
+                          data-add-to-cart
+                          data-name="Adidas Runfalcon 5"
+                          data-price="279.99"
+                          data-size="42"
+                          data-image="img/runfalcon.jpg">
+                    Adicionar ao carrinho
+                  </button>
+                </div>
+                <figcaption>
+                  <div class="product-title">Adidas Runfalcon 5</div>
+                  <div class="product-price">R$ 279,99</div>
+                </figcaption>
+              </figure>
+
+              <figure class="product-card">
+                <div class="product-media">
+                  <img src="img/corre.jpg" width="600" height="300" loading="lazy" alt="Olympikus Corre 4">
+                  <button class="add-overlay"
+                          data-add-to-cart
+                          data-name="Olympikus Corre 4"
+                          data-price="599.99"
+                          data-size="42"
+                          data-image="img/corre.jpg">
+                    Adicionar ao carrinho
+                  </button>
+                </div>
+                <figcaption>
+                  <div class="product-title">Olympikus Corre 4</div>
+                  <div class="product-price">R$ 599,99</div>
+                </figcaption>
+              </figure>
+
+              <figure class="product-card">
+                <div class="product-media">
+                  <img src="img/nimbus.jpg" width="600" height="300" loading="lazy" alt="ASICS Gel Nimbus 27">
+                  <button class="add-overlay"
+                          data-add-to-cart
+                          data-name="ASICS Gel Nimbus 27"
+                          data-price="1079.99"
+                          data-size="42"
+                          data-image="img/nimbus.jpg">
+                    Adicionar ao carrinho
+                  </button>
+                </div>
+                <figcaption>
+                  <div class="product-title">ASICS Gel Nimbus 27</div>
+                  <div class="product-price">R$ 1.079,99</div>
+                </figcaption>
+              </figure>
+            </div>
+        </section>
+
+
+        <section aria-labelledby="nossos-precos" class="wrapper">
+            <h2 id="nossos-precos">Preço justo, qualidade garantida em cada passada!</h2>
+
+            <table class="table-card price-table">
+                <caption class="visually-hidden">Tabela de preços — CodeRunner</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Marca</th>
+                        <th scope="col">Modelo</th>
+                        <th scope="col">Valor</th>
+                        <th scope="col">Classificação</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-label="Marca">Adidas</td>
+                        <td data-label="Modelo">Runfalcon 5</td>
+                        <td data-label="Valor">R$ 279,99</td>
+                        <td data-label="Classificação" class="rating rating-3"><span class="visually-hidden">3 de
+                                5</span></td>
+                    </tr>
+                    <tr>
+                        <td data-label="Marca">Olympikus</td>
+                        <td data-label="Modelo">Corre 4</td>
+                        <td data-label="Valor">R$ 599,99</td>
+                        <td data-label="Classificação" class="rating rating-4"><span class="visually-hidden">4 de
+                                5</span></td>
+                    </tr>
+                    <tr>
+                        <td data-label="Marca">ASICS</td>
+                        <td data-label="Modelo">Gel Nimbus 27</td>
+                        <td data-label="Valor">R$ 1.079,99</td>
+                        <td data-label="Classificação" class="rating rating-5"><span class="visually-hidden">5 de
+                                5</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="contato" aria-labelledby="contato-heading" class="wrapper">
+            <h2 id="contato-heading">Fale conosco</h2>
+            <address>
+                <ul class="social-links">
+                    <li>
+                        <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer"
+                            aria-label="Instagram da CodeRunner (abre em nova aba)">
+                            <img src="img/Insta.png" width="22" height="22" alt="Ícone do Instagram" loading="lazy">
+                            <span>@coderunner</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="mailto:rodrigopadrao@gmail.com"
+                            aria-label="Enviar e-mail para rodrigopadrao@gmail.com">
+                            <img src="img/email.png" width="22" height="22" alt="Ícone de e-mail" loading="lazy">
+                            <span>coderunner@ficticio.com</span>
+                        </a>
+                    </li>
+                </ul>
+            </address>
+        </section>
+
+    </main>
+
+    <footer class="wrapper">
+        <p>
+            <small>
+                &copy; <time datetime="2025">2025</time> Rodrigo Padrão · Versão 1.0.8 · Esta página é parte de um
+                exercício do curso CAIXAVERSO - 02 | Dev Front-end - I | #1453 </small>
+        </p>
+    </footer>
+  <script src="app.js" type="module" defer></script>
+</body>
+
+</html>
